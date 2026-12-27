@@ -1,3 +1,9 @@
+# XARION / gost
+
+A maintained copy in the XARION project collection. The existing contributor history and license notices are preserved. Changes made in this copy will be documented here when verified.
+
+---
+
 # gost (go-security-tracker)
 [![MIT License](http://img.shields.io/badge/license-MIT-blue.svg?style=flat)](https://github.com/vulsio/gost/blob/master/LICENSE)
 
